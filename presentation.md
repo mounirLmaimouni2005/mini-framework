@@ -4,7 +4,49 @@ theme: default
 paginate: true
 ---
 
+<style>
+section.cover {
+  background: linear-gradient(135deg, #f8fafc 0%, #e6edf5 100%);
+  border-top: 12px solid #e5b341;
+  color: #183b5b;
+  text-align: center;
+}
+
+section.cover h1 {
+  color: #183b5b;
+  font-size: 1.55em;
+  line-height: 1.2;
+  margin-bottom: 0.6em;
+}
+
+section.cover .cover-logos {
+  align-items: center;
+  display: flex;
+  gap: 48px;
+  justify-content: center;
+  margin: 0 0 32px;
+}
+
+section.cover .cover-logos img {
+  height: 90px;
+  width: auto;
+}
+
+section.cover p {
+  font-size: 0.9em;
+  line-height: 1.6;
+  margin: 0;
+}
+</style>
+
+<!-- _class: cover -->
+
 # Mini MVC Framework – Destination Guide Project
+
+<div class="cover-logos">
+  <img src="assets/ofppt-logo.png" alt="OFPPT logo" />
+  <img src="assets/solicode-logo.png" alt="Solicode logo" />
+</div>
 
 **Student: MOUNIR LMAIMOUNI**  
 **Supervisor: E-Sseraj Fouad**
