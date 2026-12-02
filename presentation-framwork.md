@@ -97,44 +97,40 @@ section.cover p {
 
 ```text
 destination-guide/
-│
-├── public/
-│   ├── index.php
-│   └── assets/
-│       ├── css/
-│       ├── js/
-│       └── images/
-│
-├── core/
-│   └── Router.php
-│
 ├── app/
 │   ├── Controllers/
 │   │   ├── DestinationController.php
-│   │   └── UserController.php
-│   │
+│   │   └── CategoryController.php
 │   ├── Models/
 │   │   ├── Destination.php
-│   │   └── User.php
-│   │
+│   │   ├── Category.php
+│   │   └── DAO/
+│   │       ├── DestinationDAO.php
+│   │       └── CategoryDAO.php
 │   ├── Services/
 │   │   ├── DestinationService.php
-│   │   └── UserService.php
-│   │
+│   │   └── CategoryService.php
 │   └── Views/
-│       ├── destinations/
-│       └── users/
-│
-└── config/
-    └── database.php
+│       └── index.php
+├── config/
+│   └── database.php
+├── core/
+│   └── Router.php
+└── public/
+    ├── assets/
+    │   ├── css/
+    │   ├── images/
+    │   └── js/
+    └── index.php
 ```
 
-- **public:** Contains the application entry point and static files.
+- **public:** Contains the application entry point and static assets.
 - **core:** Contains the Router.
 - **Controllers:** Handle user requests.
-- **Models:** Manage application data.
+- **Models:** Represent destinations and categories.
+- **DAO:** Handles database access for the models.
 - **Services:** Contain business logic.
-- **Views:** Display information to users.
+- **Views:** Contains the current `index.php` view.
 - **config:** Contains database configuration.
 
 ---
