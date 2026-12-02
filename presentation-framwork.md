@@ -143,38 +143,29 @@ destination-guide/
 
 ### A. Model
 
-- Represents the application's data.
 - Communicates with the database.
-- Performs data operations (Create, Read, Update, Delete).
-- Example: `Destination.php`.
 
 ### B. View
 
-- Represents the user interface.
-- Displays information to users.
-- Contains HTML and presentation code.
-- Example: Displaying tourist destinations.
 
+- Displays information to users.
+
+
+---
 ### C. Controller
 
 - Receives requests from the Router.
-- Coordinates the Model and Service.
-- Selects the appropriate View.
-- Example: `DestinationController.php`.
 
 ### D. Service
 
 - Contains the business logic.
-- Processes application operations.
-- Coordinates data operations when needed.
-- Example: `DestinationService.php`.
 
+---
 ### E. Router
 
 - Receives incoming requests.
 - Matches the URL with the correct route.
 - Directs the request to the appropriate Controller.
-- Example: `/destinations`.
 
 ---
 
