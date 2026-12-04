@@ -2,7 +2,7 @@
 
 
 
-require  '/../Models/DAO/CategoryDAO.php';
+require_once __DIR__ . '/../Models/DAO/CategoryDAO.php';
 
 class CategoryService
 {

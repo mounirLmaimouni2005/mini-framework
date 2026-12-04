@@ -43,21 +43,10 @@ class DatabaseConfig{
 
     public function connection(){
        $dsn = "mysql:host={$this->info->gethost()};dbname={$this->info->getdbname()};charset=utf8mb4";
-       try{
-           $pdo = new PDO($dsn,$this->info->getroot(),$this->info->getpassword());
-           $pdo->setAttribute(PDO::ATTR_ERRMODE , PDO::ERRMODE_EXCEPTION);
-           return $pdo;
-       }catch(Exception $ers){
-        $err =  $ers->getMessage();
-        echo $err;
-       }
-
+       $pdo = new PDO($dsn, $this->info->getroot(), $this->info->getpassword());
+       $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+       return $pdo;
     }
  }
-
-
- $connect = new DatabaseConnection();
- $connect->connection();
-
 
  

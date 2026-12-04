@@ -24,9 +24,9 @@ class CategoryDAO{
        $sql = 'INSERT INTO categories( name , description) VALUES(:name , :description )';
        $preparedData  = $this->pdo->prepare($sql);
 
-       $preparedData->execute([
-        ':name' =>$Category->getname(),
-        'description' =>$Category->getdescription()
+       return $preparedData->execute([
+        ':name' => $Category->getName(),
+        ':description' => $Category->getDescription()
        ]);
 
     }

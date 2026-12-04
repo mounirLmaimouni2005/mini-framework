@@ -17,9 +17,9 @@ class DestinationDAO {
                 INNER JOIN categories
                     ON destinations.category_id = categories.id';
 
-      $preparedData = $this->pdo->prerpare($sql);
+      $preparedData = $this->pdo->prepare($sql);
       $preparedData->execute();
-      $data = $preparedData->fetchALL(PDO::FETCH_ASSOC);
+      $data = $preparedData->fetchAll(PDO::FETCH_ASSOC);
       return $data;
   }
 
@@ -29,8 +29,8 @@ class DestinationDAO {
        $sql = 'INSERT INTO destinations(name ,  description ,category_id  )
                 VALUES(:name , :description , :category_id)';
 
-        $prepareddata = $this->pdo->prerpare($sql);
-        $prepareddata->execute([
+        $prepareddata = $this->pdo->prepare($sql);
+        return $prepareddata->execute([
            ':name' => $Destination->getname(),
            ':description' => $Destination->getdescription(),
            ':category_id' =>$Destination->getcategory_id()

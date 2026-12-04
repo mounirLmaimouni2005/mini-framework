@@ -1,5 +1,5 @@
 <?php
-   require '/../Models/DAO/DestinationDAO.php';
+   require_once __DIR__ . '/../Models/DAO/DestinationDAO.php';
 class DestinationService{
     private $destinationDAO;
     public function __construct($destinationsDAO){
@@ -15,9 +15,9 @@ class DestinationService{
                 !empty($destination['id']) &&
                 !empty($destination['name']) &&
                 !empty($destination['description'])&&
-                !empty($destination['category_id'])
+                !empty($destination['category_name'])
              ){
-                $validDestination[] = $destinations;
+                $validDestination[] = $destination;
              }
 
          }
