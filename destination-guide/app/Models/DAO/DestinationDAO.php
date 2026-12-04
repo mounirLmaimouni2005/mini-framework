@@ -8,13 +8,23 @@ class DestinationDAO {
   }
 
   public function getAll(){
-    $sql = 'SELECT * FROM destinations';
+       $sql = 'SELECT
+                    destinations.id,
+                    destinations.name,
+                    destinations.description,
+                    categories.name AS category_name
+                FROM destinations
+                INNER JOIN categories
+                    ON destinations.category_id = categories.id';
+
       $preparedData = $this->pdo->prerpare($sql);
       $preparedData->execute();
       $data = $preparedData->fetchALL(PDO::FETCH_ASSOC);
       return $data;
   }
 
+
+  
   public function create($Destination){
        $sql = 'INSERT INTO destinations(name ,  description ,category_id  )
                 VALUES(:name , :description , :category_id)';
